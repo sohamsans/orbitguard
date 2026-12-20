@@ -1,0 +1,9 @@
+node_modules/
+__pycache__/
+*.py[cod]
+.venv/
+.env
+dist/
+.pytest_cache/
+*.egg-info/
+.DS_Store
